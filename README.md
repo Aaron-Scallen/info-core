@@ -21,8 +21,8 @@ Info Core 2 is designed around day-to-day operational visibility and administrat
 
 ```text
 info-core-2/
-├── info-core-front/        # Next.js frontend
-└── info-core-2-backend/    # Express API + Drizzle + scripts
+├── client/    # Next.js frontend
+└── server/    # Express API + Drizzle + scripts
 ```
 
 ## Tech Stack
@@ -46,7 +46,7 @@ info-core-2/
 
 The project is set up as two separate apps:
 
-1. Install dependencies in both `info-core-2-backend` and `info-core-front`.
+1. Install dependencies in both `server` and `client`.
 2. Configure the backend environment variables.
 3. Push the database schema.
 4. Start the backend and frontend in separate terminals.
@@ -64,7 +64,7 @@ For a public-facing README, you can also move this section below the fold or rep
 
 ## API and Additional Docs
 
-Backend docs are in `info-core-2-backend`:
+Backend docs are in `server`:
 
 - `API_DOCUMENTATION.md`: Endpoint reference
 - `CRUD_ROUTES_README.md`: CRUD implementation and usage

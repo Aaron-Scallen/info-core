@@ -9,25 +9,25 @@ const demoLogins = [
   {
     role: "command_staff",
     label: "Command Staff",
-    username: "demo.command",
+    username: "garcia.command",
     password: "InfoCore123!",
   },
   {
     role: "supervisor",
     label: "Supervisor",
-    username: "demo.supervisor",
+    username: "thompson.supervisor",
     password: "InfoCore123!",
   },
   {
     role: "dispatch",
     label: "Dispatch",
-    username: "demo.dispatch",
+    username: "dispatch1",
     password: "InfoCore123!",
   },
   {
     role: "officer",
     label: "Officer",
-    username: "demo.officer",
+    username: "johnson.officer",
     password: "InfoCore123!",
   },
 ] as const;
@@ -91,6 +91,10 @@ export default function LoginPage() {
 
       if (!response.ok) {
         throw new Error(data.message || "Login failed");
+      }
+
+      if (!data.token || !data.role) {
+        throw new Error("Authentication service returned invalid credentials");
       }
 
       // Store token and role in localStorage

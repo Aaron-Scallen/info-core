@@ -1,5 +1,5 @@
 {
-  "name": "info-core-2-backend",
+  "name": "server",
   "version": "1.0.0",
   "description": "God Is Good, always!",
   "main": "index.js",
@@ -9,6 +9,7 @@
     "start": "node dist/server.js",
     "export:data": "tsx scripts/export-to-neon.ts",
     "import:data": "tsx scripts/import-to-neon.ts",
+    "seed:all": "tsx scripts/seed-all.ts",
     "seed:demo-users": "tsx scripts/seed-demo-users.ts",
     "reset:neon": "tsx scripts/reset-neon.ts",
     "db:push": "drizzle-kit push",

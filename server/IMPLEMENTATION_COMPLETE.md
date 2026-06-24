@@ -141,7 +141,7 @@ await apiClient.deleteEmployee(id);
 ## 📁 Project Structure
 
 ```
-info-core-2-backend/
+server/
 ├── src/
 │   ├── controllers/      # 7 CRUD controllers
 │   ├── routes/          # Centralized API routes
